@@ -7039,3 +7039,23 @@ report_date,slaughter_date,purchase_type,head_count,avg_net_price_cwt_carcass,av
 2026-11-27,2026-11-25,Prod. Sold Negotiated,2536.0,33.3,215.39,294.47
 2026-11-27,2026-11-25,Prod. Sold Negotiated Formula,1112.0,,,
 2026-11-27,2026-11-25,Prod. Sold Swine or Pork Market Formula,130761.0,54.59,219.79,292.22
+2026-11-30,2026-11-27,Prod. Sold (All Purchase Types),431477.0,58.04,222.38,296.42
+2026-11-30,2026-11-27,Prod. Sold Negotiated,5018.0,33.27,222.67,295.69
+2026-11-30,2026-11-27,Prod. Sold Negotiated Formula,1005.0,,,
+2026-11-30,2026-11-27,Prod. Sold Swine or Pork Market Formula,236622.0,54.5,221.81,295.4
+2026-12-01,2026-11-30,Prod. Sold (All Purchase Types),234091.0,59.03,218.69,291.82
+2026-12-01,2026-11-30,Prod. Sold Negotiated,3687.0,33.99,223.28,305.07
+2026-12-01,2026-11-30,Prod. Sold Negotiated Formula,1192.0,,,
+2026-12-01,2026-11-30,Prod. Sold Swine or Pork Market Formula,131758.0,54.6,218.87,291.48
+2026-12-02,2026-12-01,Prod. Sold (All Purchase Types),248439.0,59.37,219.58,292.98
+2026-12-02,2026-12-01,Prod. Sold Negotiated,2943.0,32.9,222.84,304.17
+2026-12-02,2026-12-01,Prod. Sold Negotiated Formula,1537.0,,,
+2026-12-02,2026-12-01,Prod. Sold Swine or Pork Market Formula,133889.0,54.22,219.84,292.37
+2026-12-03,2026-12-02,Prod. Sold (All Purchase Types),243168.0,58.59,220.06,293.49
+2026-12-03,2026-12-02,Prod. Sold Negotiated,1827.0,33.78,222.15,289.49
+2026-12-03,2026-12-02,Prod. Sold Negotiated Formula,1807.0,,,
+2026-12-03,2026-12-02,Prod. Sold Swine or Pork Market Formula,132408.0,53.53,219.57,292.38
+2026-12-04,2026-12-03,Prod. Sold (All Purchase Types),229582.0,58.59,221.01,294.61
+2026-12-04,2026-12-03,Prod. Sold Negotiated,3517.0,30.44,221.78,301.42
+2026-12-04,2026-12-03,Prod. Sold Negotiated Formula,969.0,,,
+2026-12-04,2026-12-03,Prod. Sold Swine or Pork Market Formula,125583.0,53.69,220.01,292.71
