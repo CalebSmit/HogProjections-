@@ -103,9 +103,9 @@ month,flow,country,commodity,amount
 2015-02-01,Exports,Turks and Caicos Islands,Pork,55.50195409794
 2015-02-01,Exports,Cayman Islands,Pork,71.1808509541538
 2015-02-01,Exports,Haiti,Pork,77.39272620072
-2015-02-01,Exports,Dominican Republic,Pork,4917.88507640955
+2015-02-01,Exports,Dominican Republic,Pork,4917.88507640954
 2015-02-01,Exports,Anguilla,Pork,1.87373028402
-2015-02-01,Exports,British Virgin Islands,Pork,48.3947887686638
+2015-02-01,Exports,British Virgin Islands,Pork,48.3947887686637
 2015-02-01,Exports,St. Kitts-Nevis,Pork,14.57843776074
 2015-02-01,Exports,Antigua & Barbuda,Pork,102.48002383374
 2015-02-01,Exports,St. Lucia,Pork,153.48629070306
@@ -173,7 +173,7 @@ month,flow,country,commodity,amount
 2015-02-01,Imports,Spain,Pork,247.69117767492
 2015-02-01,Imports,Italy,Pork,1689.18450205935
 2015-02-01,Imports,Australia,Pork,0.179034266590124
-2015-02-01,Imports,World total,Pork,84811.8267737018
+2015-02-01,Imports,World total,Pork,84811.8267737017
 2015-03-01,Exports,Canada,Pork,51095.8435841737
 2015-03-01,Exports,Mexico,Pork,135058.965368281
 2015-03-01,Exports,Guatemala,Pork,2718.75402611946
@@ -273,7 +273,7 @@ month,flow,country,commodity,amount
 2015-04-01,Exports,Nicaragua,Pork,206.476160165193
 2015-04-01,Exports,Costa Rica,Pork,795.173304178762
 2015-04-01,Exports,Panama,Pork,2351.28345072215
-2015-04-01,Exports,Bermuda,Pork,76.1319569582977
+2015-04-01,Exports,Bermuda,Pork,76.1319569582976
 2015-04-01,Exports,Bahamas,Pork,1003.87187670653
 2015-04-01,Exports,Jamaica,Pork,116.146765464417
 2015-04-01,Exports,Turks and Caicos Islands,Pork,45.2136260917152
@@ -404,7 +404,7 @@ month,flow,country,commodity,amount
 2015-05-01,Exports,Malaysia,Pork,57.15894799314
 2015-05-01,Exports,Singapore,Pork,1220.30448587712
 2015-05-01,Exports,Indonesia,Pork,288.7340522472
-2015-05-01,Exports,Philippines,Pork,5470.16711745094
+2015-05-01,Exports,Philippines,Pork,5470.16711745093
 2015-05-01,Exports,China,Pork,28962.8184539597
 2015-05-01,Exports,South Korea,Pork,48906.4769818453
 2015-05-01,Exports,Hong Kong,Pork,10960.623693175
@@ -514,7 +514,7 @@ month,flow,country,commodity,amount
 2015-06-01,Exports,Egypt,Pork,22.772642949
 2015-06-01,Exports,World total,Pork,412942.114625152
 2015-06-01,Imports,Canada,Pork,76288.5551433031
-2015-06-01,Imports,Mexico,Pork,1880.50635687427
+2015-06-01,Imports,Mexico,Pork,1880.50635687428
 2015-06-01,Imports,Chile,Pork,207.0298790784
 2015-06-01,Imports,Brazil,Pork,58.380595182
 2015-06-01,Imports,Finland,Pork,55.106731512
@@ -543,7 +543,7 @@ month,flow,country,commodity,amount
 2015-07-01,Exports,Costa Rica,Pork,646.426956055771
 2015-07-01,Exports,Panama,Pork,2553.12193715037
 2015-07-01,Exports,Bermuda,Pork,69.7336635933025
-2015-07-01,Exports,Bahamas,Pork,930.348591585544
+2015-07-01,Exports,Bahamas,Pork,930.348591585545
 2015-07-01,Exports,Jamaica,Pork,8.00537931396
 2015-07-01,Exports,Turks and Caicos Islands,Pork,91.09967688486
 2015-07-01,Exports,Cayman Islands,Pork,109.525781566713
@@ -558,7 +558,7 @@ month,flow,country,commodity,amount
 2015-07-01,Exports,St. Vincent and The Grenadines,Pork,47.11550587128
 2015-07-01,Exports,Grenada,Pork,21.51801461502
 2015-07-01,Exports,Barbados,Pork,266.49058471686
-2015-07-01,Exports,Trinidad and Tobago,Pork,1077.62609927792
+2015-07-01,Exports,Trinidad and Tobago,Pork,1077.62609927793
 2015-07-01,Exports,Sint Maarten,Pork,29.19031963722
 2015-07-01,Exports,Curaçao,Pork,119.20117780872
 2015-07-01,Exports,Aruba,Pork,67.7651198805
@@ -627,7 +627,7 @@ month,flow,country,commodity,amount
 2015-07-01,Imports,Croatia,Pork,4.45629982899148
 2015-07-01,Imports,Australia,Pork,0.108639185664391
 2015-07-01,Imports,New Zealand,Pork,0.541446126238895
-2015-07-01,Imports,World total,Pork,85933.1425815546
+2015-07-01,Imports,World total,Pork,85933.1425815545
 2015-08-01,Exports,Canada,Pork,43839.1121311241
 2015-08-01,Exports,Mexico,Pork,130685.696991476
 2015-08-01,Exports,Guatemala,Pork,3097.94634252684
@@ -641,7 +641,7 @@ month,flow,country,commodity,amount
 2015-08-01,Exports,Bahamas,Pork,885.107969059683
 2015-08-01,Exports,Jamaica,Pork,10.0774373931
 2015-08-01,Exports,Turks and Caicos Islands,Pork,33.841945589079
-2015-08-01,Exports,Cayman Islands,Pork,67.9515867541445
+2015-08-01,Exports,Cayman Islands,Pork,67.9515867541444
 2015-08-01,Exports,Haiti,Pork,101.900338122022
 2015-08-01,Exports,Dominican Republic,Pork,3585.49345700273
 2015-08-01,Exports,British Virgin Islands,Pork,58.5684529406411
@@ -720,7 +720,7 @@ month,flow,country,commodity,amount
 2015-08-01,Imports,Croatia,Pork,38.650554230765
 2015-08-01,Imports,Australia,Pork,0.373665346690356
 2015-08-01,Imports,New Zealand,Pork,0.528212320065638
-2015-08-01,Imports,World total,Pork,92104.2571916196
+2015-08-01,Imports,World total,Pork,92104.2571916197
 2015-09-01,Exports,Canada,Pork,51719.1675776198
 2015-09-01,Exports,Mexico,Pork,125946.34278953
 2015-09-01,Exports,Guatemala,Pork,3050.38074102804
@@ -906,7 +906,7 @@ month,flow,country,commodity,amount
 2015-10-01,Imports,Croatia,Pork,16.1268673170595
 2015-10-01,Imports,South Korea,Pork,0.014310375567138
 2015-10-01,Imports,Australia,Pork,0.339519893072321
-2015-10-01,Imports,New Zealand,Pork,58.3257727164344
+2015-10-01,Imports,New Zealand,Pork,58.3257727164343
 2015-10-01,Imports,World total,Pork,99376.021611924
 2015-11-01,Exports,Canada,Pork,47692.932614742
 2015-11-01,Exports,Mexico,Pork,137628.748931285
@@ -1084,7 +1084,7 @@ month,flow,country,commodity,amount
 2015-12-01,Exports,Republic of South Africa,Pork,1.76299212096
 2015-12-01,Exports,Namibia,Pork,86.40281789874
 2015-12-01,Exports,World total,Pork,428598.559344928
-2015-12-01,Imports,Canada,Pork,75208.6146193704
+2015-12-01,Imports,Canada,Pork,75208.6146193705
 2015-12-01,Imports,Mexico,Pork,2328.04607291909
 2015-12-01,Imports,Chile,Pork,281.814625638
 2015-12-01,Imports,Brazil,Pork,55.11555
@@ -1123,7 +1123,7 @@ month,flow,country,commodity,amount
 2016-01-01,Exports,Haiti,Pork,124.46835046002
 2016-01-01,Exports,Dominican Republic,Pork,6035.59128403901
 2016-01-01,Exports,Anguilla,Pork,1.24664760234
-2016-01-01,Exports,British Virgin Islands,Pork,55.1109442580411
+2016-01-01,Exports,British Virgin Islands,Pork,55.1109442580412
 2016-01-01,Exports,St. Kitts-Nevis,Pork,15.75965218212
 2016-01-01,Exports,Antigua & Barbuda,Pork,105.42775777128
 2016-01-01,Exports,Dominica,Pork,87.75746993286
@@ -1355,7 +1355,7 @@ month,flow,country,commodity,amount
 2016-03-01,Exports,Kenya,Pork,2.0178905166
 2016-03-01,Exports,French Southern & Antarctic Lands,Pork,9.73210540302
 2016-03-01,Exports,Republic of South Africa,Pork,44.2311107238
-2016-03-01,Exports,World total,Pork,452628.189521307
+2016-03-01,Exports,World total,Pork,452628.189521306
 2016-03-01,Imports,Canada,Pork,68426.1006610687
 2016-03-01,Imports,Mexico,Pork,2392.67057153816
 2016-03-01,Imports,Honduras,Pork,53.997806646
@@ -1377,7 +1377,7 @@ month,flow,country,commodity,amount
 2016-03-01,Imports,Australia,Pork,0.226093961573626
 2016-03-01,Imports,New Zealand,Pork,0.12872958275436
 2016-03-01,Imports,World total,Pork,99879.5518088411
-2016-04-01,Exports,Canada,Pork,41167.3034255832
+2016-04-01,Exports,Canada,Pork,41167.3034255833
 2016-04-01,Exports,Mexico,Pork,115542.045922774
 2016-04-01,Exports,Guatemala,Pork,3433.38442999524
 2016-04-01,Exports,Belize,Pork,267.860671327239
@@ -1495,7 +1495,7 @@ month,flow,country,commodity,amount
 2016-05-01,Exports,Sint Maarten,Pork,27.68110155468
 2016-05-01,Exports,Curaçao,Pork,137.80042721928
 2016-05-01,Exports,Aruba,Pork,292.78947646242
-2016-05-01,Exports,Colombia,Pork,7167.0834158479
+2016-05-01,Exports,Colombia,Pork,7167.08341584791
 2016-05-01,Exports,Guyana,Pork,11.813466987
 2016-05-01,Exports,Suriname,Pork,0.340614099
 2016-05-01,Exports,Ecuador,Pork,215.4184657884
@@ -1523,7 +1523,7 @@ month,flow,country,commodity,amount
 2016-05-01,Exports,Vietnam,Pork,42.7439829537
 2016-05-01,Exports,Singapore,Pork,899.9224013871
 2016-05-01,Exports,Indonesia,Pork,22.65992062614
-2016-05-01,Exports,Philippines,Pork,6227.51645367871
+2016-05-01,Exports,Philippines,Pork,6227.51645367872
 2016-05-01,Exports,Macao (Macau),Pork,65.0589463755
 2016-05-01,Exports,China,Pork,72501.7721393965
 2016-05-01,Exports,South Korea,Pork,31967.2698198449
@@ -1543,7 +1543,7 @@ month,flow,country,commodity,amount
 2016-05-01,Exports,Egypt,Pork,29.451545298
 2016-05-01,Exports,Equatorial Guinea,Pork,18.05446526814
 2016-05-01,Exports,Nigeria,Pork,6.15089538
-2016-05-01,Exports,World total,Pork,457933.284731923
+2016-05-01,Exports,World total,Pork,457933.284731924
 2016-05-01,Imports,Canada,Pork,64328.847924809
 2016-05-01,Imports,Mexico,Pork,2680.59120695023
 2016-05-01,Imports,Chile,Pork,516.580053075428
@@ -1857,7 +1857,7 @@ month,flow,country,commodity,amount
 2016-09-01,Exports,Bermuda,Pork,42.8003170203256
 2016-09-01,Exports,Bahamas,Pork,1223.4513427508
 2016-09-01,Exports,Jamaica,Pork,79.4333174454994
-2016-09-01,Exports,Turks and Caicos Islands,Pork,89.3099776092293
+2016-09-01,Exports,Turks and Caicos Islands,Pork,89.3099776092294
 2016-09-01,Exports,Cayman Islands,Pork,93.7996113096
 2016-09-01,Exports,Haiti,Pork,115.25816726928
 2016-09-01,Exports,Dominican Republic,Pork,5392.04646506868
@@ -1919,7 +1919,7 @@ month,flow,country,commodity,amount
 2016-09-01,Exports,Sierra Leone,Pork,52.19848235448
 2016-09-01,Exports,Nigeria,Pork,2.57319070596
 2016-09-01,Exports,Republic of South Africa,Pork,56.65093694568
-2016-09-01,Exports,World total,Pork,414183.750714226
+2016-09-01,Exports,World total,Pork,414183.750714225
 2016-09-01,Imports,Canada,Pork,64148.143246359
 2016-09-01,Imports,Mexico,Pork,2859.29456259842
 2016-09-01,Imports,Chile,Pork,360.570337344
@@ -1939,7 +1939,7 @@ month,flow,country,commodity,amount
 2016-09-01,Imports,China,Pork,0.0035601422142636
 2016-09-01,Imports,New Zealand,Pork,1.08301838155116
 2016-09-01,Imports,Ivory Coast,Pork,41.299183926
-2016-09-01,Imports,World total,Pork,84482.5344499465
+2016-09-01,Imports,World total,Pork,84482.5344499466
 2016-10-01,Exports,Canada,Pork,44808.4519718445
 2016-10-01,Exports,Mexico,Pork,146776.935151157
 2016-10-01,Exports,Guatemala,Pork,4836.78466894728
@@ -2050,7 +2050,7 @@ month,flow,country,commodity,amount
 2016-11-01,Exports,Bahamas,Pork,2051.65714631601
 2016-11-01,Exports,Jamaica,Pork,6.9262609374
 2016-11-01,Exports,Turks and Caicos Islands,Pork,117.80842990644
-2016-11-01,Exports,Cayman Islands,Pork,96.9457471726748
+2016-11-01,Exports,Cayman Islands,Pork,96.9457471726747
 2016-11-01,Exports,Haiti,Pork,71.00016015708
 2016-11-01,Exports,Dominican Republic,Pork,6547.3252169472
 2016-11-01,Exports,Anguilla,Pork,6.9929507529
@@ -2218,7 +2218,7 @@ month,flow,country,commodity,amount
 2016-12-01,Imports,"Germany, Fed. Republic",Pork,75.3189264702
 2016-12-01,Imports,Hungary,Pork,38.01773635632
 2016-12-01,Imports,Lithuania,Pork,21.133514862966
-2016-12-01,Imports,Poland,Pork,5447.42511660842
+2016-12-01,Imports,Poland,Pork,5447.42511660843
 2016-12-01,Imports,Spain,Pork,1470.8130161445
 2016-12-01,Imports,Italy,Pork,1872.5813756896
 2016-12-01,Imports,Croatia,Pork,32.972326632
@@ -2296,7 +2296,7 @@ month,flow,country,commodity,amount
 2017-01-01,Exports,Equatorial Guinea,Pork,18.88734941352
 2017-01-01,Exports,French Southern & Antarctic Lands,Pork,7.22048978952
 2017-01-01,Exports,World total,Pork,457377.361310254
-2017-01-01,Imports,Canada,Pork,61191.9320668775
+2017-01-01,Imports,Canada,Pork,61191.9320668776
 2017-01-01,Imports,Mexico,Pork,2814.6744935429
 2017-01-01,Imports,Chile,Pork,211.822286382
 2017-01-01,Imports,Brazil,Pork,1016.23153401
@@ -2320,7 +2320,7 @@ month,flow,country,commodity,amount
 2017-02-01,Exports,Guatemala,Pork,3639.14696007072
 2017-02-01,Exports,Belize,Pork,167.09482706112
 2017-02-01,Exports,El Salvador,Pork,1078.04041792043
-2017-02-01,Exports,Honduras,Pork,6772.54053668745
+2017-02-01,Exports,Honduras,Pork,6772.54053668744
 2017-02-01,Exports,Nicaragua,Pork,1044.43040191017
 2017-02-01,Exports,Costa Rica,Pork,1257.02078340966
 2017-02-01,Exports,Panama,Pork,1280.78971269286
@@ -2407,7 +2407,7 @@ month,flow,country,commodity,amount
 2017-02-01,Imports,South Korea,Pork,0.014310375567138
 2017-02-01,Imports,Australia,Pork,0.208871648957286
 2017-02-01,Imports,New Zealand,Pork,1.47715953647088
-2017-02-01,Imports,World total,Pork,81685.6443353598
+2017-02-01,Imports,World total,Pork,81685.6443353599
 2017-03-01,Exports,Canada,Pork,53140.6289486213
 2017-03-01,Exports,Mexico,Pork,156933.697341489
 2017-03-01,Exports,Guatemala,Pork,2919.00202495524
@@ -2415,7 +2415,7 @@ month,flow,country,commodity,amount
 2017-03-01,Exports,El Salvador,Pork,1219.03882572047
 2017-03-01,Exports,Honduras,Pork,6229.29394171623
 2017-03-01,Exports,Nicaragua,Pork,1308.26521383214
-2017-03-01,Exports,Costa Rica,Pork,1229.07147556949
+2017-03-01,Exports,Costa Rica,Pork,1229.07147556948
 2017-03-01,Exports,Panama,Pork,1668.7100281257
 2017-03-01,Exports,Bermuda,Pork,72.56658818052
 2017-03-01,Exports,Bahamas,Pork,1261.6664794839
@@ -2503,7 +2503,7 @@ month,flow,country,commodity,amount
 2017-04-01,Exports,Guatemala,Pork,2972.49567864228
 2017-04-01,Exports,Belize,Pork,257.1778645569
 2017-04-01,Exports,El Salvador,Pork,998.09988492564
-2017-04-01,Exports,Honduras,Pork,6352.95957889583
+2017-04-01,Exports,Honduras,Pork,6352.95957889582
 2017-04-01,Exports,Nicaragua,Pork,1446.81830712846
 2017-04-01,Exports,Costa Rica,Pork,1154.34431207424
 2017-04-01,Exports,Panama,Pork,1479.2805283221
@@ -2549,7 +2549,7 @@ month,flow,country,commodity,amount
 2017-04-01,Exports,Vietnam,Pork,675.5787438939
 2017-04-01,Exports,Singapore,Pork,1350.58695366042
 2017-04-01,Exports,Indonesia,Pork,77.77906416
-2017-04-01,Exports,Philippines,Pork,8058.36461411817
+2017-04-01,Exports,Philippines,Pork,8058.36461411816
 2017-04-01,Exports,China,Pork,38429.0133524035
 2017-04-01,Exports,South Korea,Pork,45477.0783766228
 2017-04-01,Exports,Hong Kong,Pork,18016.4505962083
@@ -2762,12 +2762,12 @@ month,flow,country,commodity,amount
 2017-06-01,Exports,Angola,Pork,81.68746213404
 2017-06-01,Exports,Liberia,Pork,6.77617027164
 2017-06-01,Exports,French Southern & Antarctic Lands,Pork,4.25516296842
-2017-06-01,Exports,World total,Pork,448369.380807975
+2017-06-01,Exports,World total,Pork,448369.380807976
 2017-06-01,Imports,Canada,Pork,60565.4373253987
 2017-06-01,Imports,Mexico,Pork,2687.18755576128
 2017-06-01,Imports,Chile,Pork,235.967306526
 2017-06-01,Imports,Brazil,Pork,1227.97956872304
-2017-06-01,Imports,Denmark,Pork,6608.32061912494
+2017-06-01,Imports,Denmark,Pork,6608.32061912495
 2017-06-01,Imports,United Kingdom,Pork,1633.157522136
 2017-06-01,Imports,Ireland,Pork,877.166182872
 2017-06-01,Imports,Netherlands,Pork,1215.2778154398
@@ -2947,7 +2947,7 @@ month,flow,country,commodity,amount
 2017-08-01,Exports,South Korea,Pork,23948.8652463694
 2017-08-01,Exports,Hong Kong,Pork,8871.29844132924
 2017-08-01,Exports,Taiwan,Pork,2171.63212457688
-2017-08-01,Exports,Japan,Pork,99526.9411966272
+2017-08-01,Exports,Japan,Pork,99526.9411966271
 2017-08-01,Exports,Australia,Pork,14223.1561792967
 2017-08-01,Exports,New Zealand,Pork,2207.00208786498
 2017-08-01,Exports,Cook Islands,Pork,43.46211652398
@@ -3099,7 +3099,7 @@ month,flow,country,commodity,amount
 2017-10-01,Exports,Bahamas,Pork,1484.30076126318
 2017-10-01,Exports,Jamaica,Pork,142.32298879008
 2017-10-01,Exports,Turks and Caicos Islands,Pork,70.9873953957
-2017-10-01,Exports,Cayman Islands,Pork,133.281182855018
+2017-10-01,Exports,Cayman Islands,Pork,133.281182855019
 2017-10-01,Exports,Haiti,Pork,321.67436776776
 2017-10-01,Exports,Dominican Republic,Pork,5918.19748105178
 2017-10-01,Exports,Anguilla,Pork,18.87599561022
@@ -3190,7 +3190,7 @@ month,flow,country,commodity,amount
 2017-11-01,Exports,El Salvador,Pork,2524.54995440424
 2017-11-01,Exports,Honduras,Pork,8722.80160581837
 2017-11-01,Exports,Nicaragua,Pork,2392.27261235802
-2017-11-01,Exports,Costa Rica,Pork,1016.08999893988
+2017-11-01,Exports,Costa Rica,Pork,1016.08999893989
 2017-11-01,Exports,Panama,Pork,3595.0417749878
 2017-11-01,Exports,Bermuda,Pork,51.96906938916
 2017-11-01,Exports,Bahamas,Pork,1837.49465540062
@@ -3274,7 +3274,7 @@ month,flow,country,commodity,amount
 2017-11-01,Imports,"Germany, Fed. Republic",Pork,210.26723420808
 2017-11-01,Imports,Austria,Pork,11.22805166112
 2017-11-01,Imports,Hungary,Pork,91.78134600726
-2017-11-01,Imports,Lithuania,Pork,87.3458983904606
+2017-11-01,Imports,Lithuania,Pork,87.3458983904605
 2017-11-01,Imports,Poland,Pork,14928.7880374267
 2017-11-01,Imports,Spain,Pork,2241.37130708862
 2017-11-01,Imports,Italy,Pork,2481.11707733368
@@ -3334,7 +3334,7 @@ month,flow,country,commodity,amount
 2017-12-01,Exports,Indonesia,Pork,118.57418331192
 2017-12-01,Exports,Philippines,Pork,6261.83925937017
 2017-12-01,Exports,China,Pork,25188.0688102491
-2017-12-01,Exports,South Korea,Pork,58909.786429846
+2017-12-01,Exports,South Korea,Pork,58909.7864298459
 2017-12-01,Exports,Hong Kong,Pork,16391.6440940234
 2017-12-01,Exports,Taiwan,Pork,2272.40017124274
 2017-12-01,Exports,Japan,Pork,99258.3875266427
@@ -3372,10 +3372,10 @@ month,flow,country,commodity,amount
 2017-12-01,Imports,Croatia,Pork,29.92774365
 2017-12-01,Imports,Australia,Pork,0.174446968498916
 2017-12-01,Imports,New Zealand,Pork,0.87170380131413
-2017-12-01,Imports,World total,Pork,92655.8477906238
+2017-12-01,Imports,World total,Pork,92655.8477906239
 2018-01-01,Exports,Canada,Pork,36893.8760054063
 2018-01-01,Exports,Mexico,Pork,162802.072267206
-2018-01-01,Exports,Guatemala,Pork,3370.16486399703
+2018-01-01,Exports,Guatemala,Pork,3370.16486399702
 2018-01-01,Exports,Belize,Pork,393.69540018816
 2018-01-01,Exports,El Salvador,Pork,2096.14020141834
 2018-01-01,Exports,Honduras,Pork,7567.46324587066
@@ -3549,7 +3549,7 @@ month,flow,country,commodity,amount
 2018-02-01,Exports,French Southern & Antarctic Lands,Pork,10.1760942276
 2018-02-01,Exports,Republic of South Africa,Pork,202.79618912826
 2018-02-01,Exports,World total,Pork,490945.266407619
-2018-02-01,Imports,Canada,Pork,55175.4017597496
+2018-02-01,Imports,Canada,Pork,55175.4017597495
 2018-02-01,Imports,Mexico,Pork,3408.84748623177
 2018-02-01,Imports,Chile,Pork,424.75349763
 2018-02-01,Imports,Brazil,Pork,1024.479024912
@@ -3739,7 +3739,7 @@ month,flow,country,commodity,amount
 2018-04-01,Imports,Mexico,Pork,3444.62323391294
 2018-04-01,Imports,Chile,Pork,281.43560702376
 2018-04-01,Imports,Brazil,Pork,1415.673766458
-2018-04-01,Imports,Denmark,Pork,8467.51076768236
+2018-04-01,Imports,Denmark,Pork,8467.51076768235
 2018-04-01,Imports,United Kingdom,Pork,1778.955788862
 2018-04-01,Imports,Ireland,Pork,955.600019766
 2018-04-01,Imports,Netherlands,Pork,1456.40567636762
@@ -3838,7 +3838,7 @@ month,flow,country,commodity,amount
 2018-05-01,Imports,Chile,Pork,330.106870548
 2018-05-01,Imports,Brazil,Pork,1361.53682542989
 2018-05-01,Imports,Finland,Pork,108.493857864
-2018-05-01,Imports,Denmark,Pork,8897.41148564222
+2018-05-01,Imports,Denmark,Pork,8897.41148564223
 2018-05-01,Imports,United Kingdom,Pork,2528.730094086
 2018-05-01,Imports,Ireland,Pork,895.44029463
 2018-05-01,Imports,Netherlands,Pork,1343.93767870154
@@ -3868,7 +3868,7 @@ month,flow,country,commodity,amount
 2018-06-01,Exports,Turks and Caicos Islands,Pork,85.85882742024
 2018-06-01,Exports,Cayman Islands,Pork,78.49814571774
 2018-06-01,Exports,Haiti,Pork,115.17844813776
-2018-06-01,Exports,Dominican Republic,Pork,8907.97345590827
+2018-06-01,Exports,Dominican Republic,Pork,8907.97345590828
 2018-06-01,Exports,Anguilla,Pork,5.09666718582
 2018-06-01,Exports,British Virgin Islands,Pork,65.3404766049
 2018-06-01,Exports,St. Kitts-Nevis,Pork,35.67018871206
@@ -4287,7 +4287,7 @@ month,flow,country,commodity,amount
 2018-10-01,Exports,South Korea,Pork,58997.3510174
 2018-10-01,Exports,Hong Kong,Pork,4293.122150016
 2018-10-01,Exports,Taiwan,Pork,3834.2006490123
-2018-10-01,Exports,Japan,Pork,110023.995957438
+2018-10-01,Exports,Japan,Pork,110023.995957437
 2018-10-01,Exports,Australia,Pork,15432.0848156538
 2018-10-01,Exports,New Zealand,Pork,1404.38976149052
 2018-10-01,Exports,Cook Islands,Pork,9.36834277302
@@ -4400,7 +4400,7 @@ month,flow,country,commodity,amount
 2018-11-01,Exports,French Southern & Antarctic Lands,Pork,7.27234249896
 2018-11-01,Exports,Republic of South Africa,Pork,5.81757857982
 2018-11-01,Exports,World total,Pork,513262.522163516
-2018-11-01,Imports,Canada,Pork,49123.6534652465
+2018-11-01,Imports,Canada,Pork,49123.6534652466
 2018-11-01,Imports,Mexico,Pork,3795.55958615944
 2018-11-01,Imports,Chile,Pork,433.095787278
 2018-11-01,Imports,Brazil,Pork,2119.190692878
@@ -4497,7 +4497,7 @@ month,flow,country,commodity,amount
 2018-12-01,Exports,Egypt,Pork,6.48158868
 2018-12-01,Exports,French Southern & Antarctic Lands,Pork,5.35379224968
 2018-12-01,Exports,World total,Pork,525963.757352929
-2018-12-01,Imports,Canada,Pork,45609.3819735027
+2018-12-01,Imports,Canada,Pork,45609.3819735028
 2018-12-01,Imports,Mexico,Pork,4448.97114870271
 2018-12-01,Imports,Chile,Pork,394.126888806
 2018-12-01,Imports,Brazil,Pork,2379.71446792263
@@ -4514,7 +4514,7 @@ month,flow,country,commodity,amount
 2018-12-01,Imports,Vietnam,Pork,0.029518265978208
 2018-12-01,Imports,Australia,Pork,0.0023734281428424
 2018-12-01,Imports,New Zealand,Pork,0.672488077926541
-2018-12-01,Imports,World total,Pork,80338.7861575162
+2018-12-01,Imports,World total,Pork,80338.7861575163
 2019-01-01,Exports,Canada,Pork,41511.0368566278
 2019-01-01,Exports,Mexico,Pork,142343.20758304
 2019-01-01,Exports,Guatemala,Pork,4082.7415761909
@@ -4569,7 +4569,7 @@ month,flow,country,commodity,amount
 2019-01-01,Exports,Malaysia,Pork,82.58291345178
 2019-01-01,Exports,Singapore,Pork,1002.35603997396
 2019-01-01,Exports,Indonesia,Pork,74.5058618766
-2019-01-01,Exports,Philippines,Pork,6341.4455704947
+2019-01-01,Exports,Philippines,Pork,6341.44557049471
 2019-01-01,Exports,China,Pork,23475.6928482955
 2019-01-01,Exports,South Korea,Pork,55063.1723480156
 2019-01-01,Exports,Hong Kong,Pork,2384.49201630318
@@ -4590,7 +4590,7 @@ month,flow,country,commodity,amount
 2019-01-01,Exports,French Southern & Antarctic Lands,Pork,2.53106037954
 2019-01-01,Exports,World total,Pork,477755.486877841
 2019-01-01,Imports,Canada,Pork,46887.9409210008
-2019-01-01,Imports,Mexico,Pork,4628.94449119647
+2019-01-01,Imports,Mexico,Pork,4628.94449119648
 2019-01-01,Imports,Chile,Pork,372.210741504
 2019-01-01,Imports,Brazil,Pork,1792.52001208863
 2019-01-01,Imports,Finland,Pork,145.150107858
@@ -4610,7 +4610,7 @@ month,flow,country,commodity,amount
 2019-01-01,Imports,Japan,Pork,0.8997062382
 2019-01-01,Imports,New Zealand,Pork,0.627049692164426
 2019-01-01,Imports,World total,Pork,84198.8620649898
-2019-02-01,Exports,Canada,Pork,40189.4732856175
+2019-02-01,Exports,Canada,Pork,40189.4732856174
 2019-02-01,Exports,Mexico,Pork,116776.366402284
 2019-02-01,Exports,Guatemala,Pork,3763.58691499938
 2019-02-01,Exports,Belize,Pork,434.21388337152
@@ -4663,7 +4663,7 @@ month,flow,country,commodity,amount
 2019-02-01,Exports,Malaysia,Pork,76.215987162
 2019-02-01,Exports,Singapore,Pork,967.91847746832
 2019-02-01,Exports,Indonesia,Pork,68.86773952758
-2019-02-01,Exports,Philippines,Pork,7882.5048830385
+2019-02-01,Exports,Philippines,Pork,7882.50488303851
 2019-02-01,Exports,China,Pork,29937.6987749645
 2019-02-01,Exports,South Korea,Pork,59007.8367728338
 2019-02-01,Exports,Hong Kong,Pork,2143.54777561218
@@ -4735,7 +4735,7 @@ month,flow,country,commodity,amount
 2019-03-01,Exports,Sint Maarten,Pork,81.2152982403
 2019-03-01,Exports,Curaçao,Pork,349.8597325125
 2019-03-01,Exports,Aruba,Pork,314.46971244427
-2019-03-01,Exports,Colombia,Pork,28753.5075065443
+2019-03-01,Exports,Colombia,Pork,28753.5075065442
 2019-03-01,Exports,Venezuela,Pork,11.41769324556
 2019-03-01,Exports,Guyana,Pork,26.73900043542
 2019-03-01,Exports,Ecuador,Pork,65.02534793622
@@ -4886,7 +4886,7 @@ month,flow,country,commodity,amount
 2019-04-01,Exports,Liberia,Pork,23.84973307332
 2019-04-01,Exports,French Southern & Antarctic Lands,Pork,2.10327552666
 2019-04-01,Exports,World total,Pork,524650.449657814
-2019-04-01,Imports,Canada,Pork,41516.6623017308
+2019-04-01,Imports,Canada,Pork,41516.6623017309
 2019-04-01,Imports,Mexico,Pork,4290.4397223336
 2019-04-01,Imports,Chile,Pork,309.75450572304
 2019-04-01,Imports,Brazil,Pork,1991.587171518
@@ -4908,7 +4908,7 @@ month,flow,country,commodity,amount
 2019-04-01,Imports,World total,Pork,79242.3056441334
 2019-05-01,Exports,Canada,Pork,42865.5308854891
 2019-05-01,Exports,Mexico,Pork,108743.36990205
-2019-05-01,Exports,Guatemala,Pork,4384.62115495593
+2019-05-01,Exports,Guatemala,Pork,4384.62115495594
 2019-05-01,Exports,Belize,Pork,502.66688940846
 2019-05-01,Exports,El Salvador,Pork,1688.4566069175
 2019-05-01,Exports,Honduras,Pork,8144.76285819126
@@ -4990,7 +4990,7 @@ month,flow,country,commodity,amount
 2019-05-01,Exports,French Southern & Antarctic Lands,Pork,9.06774256332
 2019-05-01,Exports,World total,Pork,511300.93817608
 2019-05-01,Imports,Canada,Pork,42809.3966118612
-2019-05-01,Imports,Mexico,Pork,4777.07473704855
+2019-05-01,Imports,Mexico,Pork,4777.07473704854
 2019-05-01,Imports,Chile,Pork,301.329939582
 2019-05-01,Imports,Brazil,Pork,2370.760109298
 2019-05-01,Imports,Finland,Pork,54.436526424
@@ -5266,7 +5266,7 @@ month,flow,country,commodity,amount
 2019-08-01,Exports,Singapore,Pork,674.63573887962
 2019-08-01,Exports,Indonesia,Pork,215.25219319716
 2019-08-01,Exports,Philippines,Pork,11846.618709853
-2019-08-01,Exports,China,Pork,93242.992249221
+2019-08-01,Exports,China,Pork,93242.9922492209
 2019-08-01,Exports,South Korea,Pork,42407.2008184293
 2019-08-01,Exports,Hong Kong,Pork,3703.6181321748
 2019-08-01,Exports,Taiwan,Pork,3478.11360892128
@@ -5467,7 +5467,7 @@ month,flow,country,commodity,amount
 2019-10-01,Exports,Philippines,Pork,9942.25885461431
 2019-10-01,Exports,China,Pork,94828.9877479615
 2019-10-01,Exports,South Korea,Pork,47254.5086552456
-2019-10-01,Exports,Hong Kong,Pork,7068.6437383786
+2019-10-01,Exports,Hong Kong,Pork,7068.64373837861
 2019-10-01,Exports,Taiwan,Pork,1623.3031924893
 2019-10-01,Exports,Japan,Pork,92717.0884234703
 2019-10-01,Exports,Australia,Pork,26420.8302261364
@@ -5500,12 +5500,12 @@ month,flow,country,commodity,amount
 2019-10-01,Imports,Lithuania,Pork,34.93137578742
 2019-10-01,Imports,Poland,Pork,7191.30349854318
 2019-10-01,Imports,Spain,Pork,2104.84993541508
-2019-10-01,Imports,Italy,Pork,3615.10705272884
+2019-10-01,Imports,Italy,Pork,3615.10705272883
 2019-10-01,Imports,Hong Kong,Pork,0.000299171614644
 2019-10-01,Imports,Australia,Pork,0.234381015299264
 2019-10-01,Imports,New Zealand,Pork,1.08528489258174
 2019-10-01,Imports,World total,Pork,81972.8137116441
-2019-11-01,Exports,Canada,Pork,53098.5519882955
+2019-11-01,Exports,Canada,Pork,53098.5519882956
 2019-11-01,Exports,Mexico,Pork,128755.099698947
 2019-11-01,Exports,Guatemala,Pork,4686.9246286947
 2019-11-01,Exports,Belize,Pork,855.63763016382
@@ -5535,7 +5535,7 @@ month,flow,country,commodity,amount
 2019-11-01,Exports,Sint Maarten,Pork,168.17211560142
 2019-11-01,Exports,Curaçao,Pork,377.6099710131
 2019-11-01,Exports,Aruba,Pork,645.775243822124
-2019-11-01,Exports,Colombia,Pork,29211.2498114249
+2019-11-01,Exports,Colombia,Pork,29211.249811425
 2019-11-01,Exports,Venezuela,Pork,16.7718823272
 2019-11-01,Exports,Guyana,Pork,51.84082652742
 2019-11-01,Exports,Suriname,Pork,15.069693681
@@ -5603,7 +5603,7 @@ month,flow,country,commodity,amount
 2019-11-01,Imports,Australia,Pork,0.10119978484691
 2019-11-01,Imports,New Zealand,Pork,0.94658490484818
 2019-11-01,Imports,World total,Pork,75365.2285676336
-2019-12-01,Exports,Canada,Pork,44322.4055097319
+2019-12-01,Exports,Canada,Pork,44322.4055097318
 2019-12-01,Exports,Mexico,Pork,149652.37797442
 2019-12-01,Exports,Guatemala,Pork,2762.612930511
 2019-12-01,Exports,Belize,Pork,735.24262749588
@@ -5660,7 +5660,7 @@ month,flow,country,commodity,amount
 2019-12-01,Exports,South Korea,Pork,51007.4791689116
 2019-12-01,Exports,Hong Kong,Pork,6612.54900290964
 2019-12-01,Exports,Taiwan,Pork,954.50293372014
-2019-12-01,Exports,Japan,Pork,90954.4571770854
+2019-12-01,Exports,Japan,Pork,90954.4571770855
 2019-12-01,Exports,Australia,Pork,28886.1536278048
 2019-12-01,Exports,New Zealand,Pork,1764.44593689168
 2019-12-01,Exports,Cook Islands,Pork,27.7424120925
@@ -5788,15 +5788,15 @@ month,flow,country,commodity,amount
 2020-01-01,Imports,"Germany, Fed. Republic",Pork,73.05998258412
 2020-01-01,Imports,Hungary,Pork,177.49947445146
 2020-01-01,Imports,Lithuania,Pork,57.138185744992
-2020-01-01,Imports,Poland,Pork,6754.84680711598
+2020-01-01,Imports,Poland,Pork,6754.84680711599
 2020-01-01,Imports,Spain,Pork,590.10729060528
 2020-01-01,Imports,San Marino,Pork,1.86390912292
 2020-01-01,Imports,Italy,Pork,2305.27701493517
 2020-01-01,Imports,China,Pork,12.23318292336
 2020-01-01,Imports,Australia,Pork,0.267289892910104
 2020-01-01,Imports,New Zealand,Pork,0.478590783769741
-2020-01-01,Imports,World total,Pork,70458.9191299975
-2020-02-01,Exports,Canada,Pork,47201.0252028957
+2020-01-01,Imports,World total,Pork,70458.9191299976
+2020-02-01,Exports,Canada,Pork,47201.0252028958
 2020-02-01,Exports,Mexico,Pork,138212.741120952
 2020-02-01,Exports,Guatemala,Pork,3822.30369299016
 2020-02-01,Exports,Belize,Pork,354.79925424216
@@ -5851,7 +5851,7 @@ month,flow,country,commodity,amount
 2020-02-01,Exports,Malaysia,Pork,125.77198754106
 2020-02-01,Exports,Singapore,Pork,903.6692667072
 2020-02-01,Exports,Indonesia,Pork,145.8357453
-2020-02-01,Exports,Philippines,Pork,5734.07799336462
+2020-02-01,Exports,Philippines,Pork,5734.07799336461
 2020-02-01,Exports,China,Pork,191393.000443578
 2020-02-01,Exports,South Korea,Pork,52228.3575619877
 2020-02-01,Exports,Hong Kong,Pork,5493.22464833478
@@ -5983,7 +5983,7 @@ month,flow,country,commodity,amount
 2020-03-01,Imports,Poland,Pork,6274.92511124215
 2020-03-01,Imports,Spain,Pork,1268.64324831132
 2020-03-01,Imports,San Marino,Pork,0.8573981965432
-2020-03-01,Imports,Italy,Pork,2485.16698975074
+2020-03-01,Imports,Italy,Pork,2485.16698975073
 2020-03-01,Imports,Croatia,Pork,3.690413714097
 2020-03-01,Imports,Vietnam,Pork,0.07853254884405
 2020-03-01,Imports,South Korea,Pork,0.0124455391691904
@@ -5991,7 +5991,7 @@ month,flow,country,commodity,amount
 2020-03-01,Imports,New Zealand,Pork,0.1354394258709
 2020-03-01,Imports,World total,Pork,70868.4447712945
 2020-04-01,Exports,Canada,Pork,36045.0335760427
-2020-04-01,Exports,Mexico,Pork,98894.0749886281
+2020-04-01,Exports,Mexico,Pork,98894.074988628
 2020-04-01,Exports,Guatemala,Pork,3492.04536228726
 2020-04-01,Exports,Belize,Pork,420.61998570354
 2020-04-01,Exports,El Salvador,Pork,1808.06998290156
@@ -6084,7 +6084,7 @@ month,flow,country,commodity,amount
 2020-04-01,Imports,Australia,Pork,0.174446968498916
 2020-04-01,Imports,New Zealand,Pork,0.2708788517418
 2020-04-01,Imports,World total,Pork,58021.9857718074
-2020-05-01,Exports,Canada,Pork,38943.3161634464
+2020-05-01,Exports,Canada,Pork,38943.3161634463
 2020-05-01,Exports,Mexico,Pork,84979.3175262114
 2020-05-01,Exports,Guatemala,Pork,2295.75673037466
 2020-05-01,Exports,Belize,Pork,265.20315160752
@@ -6136,7 +6136,7 @@ month,flow,country,commodity,amount
 2020-05-01,Exports,South Korea,Pork,50420.3650054108
 2020-05-01,Exports,Hong Kong,Pork,7534.2425536098
 2020-05-01,Exports,Taiwan,Pork,6299.32411351152
-2020-05-01,Exports,Japan,Pork,83632.2429317836
+2020-05-01,Exports,Japan,Pork,83632.2429317835
 2020-05-01,Exports,Australia,Pork,20124.9470205038
 2020-05-01,Exports,New Zealand,Pork,3026.68004040192
 2020-05-01,Exports,Western Samoa,Pork,42.09309035442
@@ -6435,7 +6435,7 @@ month,flow,country,commodity,amount
 2020-09-01,Exports,Guatemala,Pork,2467.26803259594
 2020-09-01,Exports,Belize,Pork,466.2484519896
 2020-09-01,Exports,El Salvador,Pork,1484.62633984014
-2020-09-01,Exports,Honduras,Pork,7623.16264320104
+2020-09-01,Exports,Honduras,Pork,7623.16264320103
 2020-09-01,Exports,Nicaragua,Pork,424.7196566823
 2020-09-01,Exports,Costa Rica,Pork,989.18057956158
 2020-09-01,Exports,Panama,Pork,4006.649158092
@@ -6604,7 +6604,7 @@ month,flow,country,commodity,amount
 2020-10-01,Exports,Gabon,Pork,98.64329812092
 2020-10-01,Exports,Congo (Brazzaville),Pork,70.6413799728
 2020-10-01,Exports,Republic of South Africa,Pork,53.1471532473
-2020-10-01,Exports,World total,Pork,590041.744218524
+2020-10-01,Exports,World total,Pork,590041.744218523
 2020-10-01,Imports,Canada,Pork,53434.4860662032
 2020-10-01,Imports,Mexico,Pork,9791.80905549675
 2020-10-01,Imports,Colombia,Pork,56.48241564
@@ -6742,7 +6742,7 @@ month,flow,country,commodity,amount
 2020-12-01,Exports,Bahamas,Pork,1723.21932912192
 2020-12-01,Exports,Jamaica,Pork,21.31470437418
 2020-12-01,Exports,Turks and Caicos Islands,Pork,185.4392442147
-2020-12-01,Exports,Cayman Islands,Pork,99.5736137167769
+2020-12-01,Exports,Cayman Islands,Pork,99.5736137167768
 2020-12-01,Exports,Haiti,Pork,118.39935678732
 2020-12-01,Exports,Dominican Republic,Pork,11958.7596749388
 2020-12-01,Exports,British Virgin Islands,Pork,38.7978198048
@@ -6782,7 +6782,7 @@ month,flow,country,commodity,amount
 2020-12-01,Exports,Malaysia,Pork,187.2364520691
 2020-12-01,Exports,Singapore,Pork,547.37344891278
 2020-12-01,Exports,Indonesia,Pork,44.15156796204
-2020-12-01,Exports,Philippines,Pork,10047.9675538046
+2020-12-01,Exports,Philippines,Pork,10047.9675538045
 2020-12-01,Exports,China,Pork,152609.417536498
 2020-12-01,Exports,South Korea,Pork,44043.4272625742
 2020-12-01,Exports,Hong Kong,Pork,3690.85453924446
@@ -6914,8 +6914,8 @@ month,flow,country,commodity,amount
 2021-01-01,Imports,Croatia,Pork,15.0037206970842
 2021-01-01,Imports,South Korea,Pork,0.0110095154188992
 2021-01-01,Imports,New Zealand,Pork,0.2708788517418
-2021-01-01,Imports,World total,Pork,81146.156725774
-2021-02-01,Exports,Canada,Pork,46854.9238161489
+2021-01-01,Imports,World total,Pork,81146.1567257739
+2021-02-01,Exports,Canada,Pork,46854.923816149
 2021-02-01,Exports,Mexico,Pork,127495.00309697
 2021-02-01,Exports,Guatemala,Pork,7287.81498867671
 2021-02-01,Exports,Belize,Pork,335.74527949788
@@ -7570,7 +7570,7 @@ month,flow,country,commodity,amount
 2021-09-01,Exports,Belize,Pork,344.93895006984
 2021-09-01,Exports,El Salvador,Pork,1975.56481657836
 2021-09-01,Exports,Honduras,Pork,12063.8772572648
-2021-09-01,Exports,Nicaragua,Pork,3064.53199189552
+2021-09-01,Exports,Nicaragua,Pork,3064.53199189553
 2021-09-01,Exports,Costa Rica,Pork,1818.21754932048
 2021-09-01,Exports,Panama,Pork,3145.68383334337
 2021-09-01,Exports,Bermuda,Pork,85.15877175036
@@ -7824,7 +7824,7 @@ month,flow,country,commodity,amount
 2021-11-01,Exports,Equatorial Guinea,Pork,1.6250268762
 2021-11-01,Exports,Gabon,Pork,96.05231611542
 2021-11-01,Exports,Angola,Pork,55.62001160604
-2021-11-01,Exports,World total,Pork,578739.583646935
+2021-11-01,Exports,World total,Pork,578739.583646936
 2021-11-01,Imports,Canada,Pork,80834.1839221193
 2021-11-01,Imports,Mexico,Pork,12322.1836849079
 2021-11-01,Imports,Chile,Pork,384.587489412
@@ -7877,7 +7877,7 @@ month,flow,country,commodity,amount
 2021-12-01,Exports,Trinidad and Tobago,Pork,190.63452414258
 2021-12-01,Exports,Sint Maarten,Pork,146.2927634406
 2021-12-01,Exports,Curaçao,Pork,93.50864529804
-2021-12-01,Exports,Aruba,Pork,215.907227730022
+2021-12-01,Exports,Aruba,Pork,215.907227730023
 2021-12-01,Exports,Guadeloupe,Pork,6.74301275676
 2021-12-01,Exports,Colombia,Pork,28168.263690302
 2021-12-01,Exports,Guyana,Pork,28.42758656388
@@ -7919,7 +7919,7 @@ month,flow,country,commodity,amount
 2021-12-01,Exports,Gabon,Pork,22.27397949882
 2021-12-01,Exports,British Indian Ocean Territory,Pork,1.31324923296
 2021-12-01,Exports,World total,Pork,531871.595508462
-2021-12-01,Imports,Canada,Pork,70595.8558857192
+2021-12-01,Imports,Canada,Pork,70595.8558857191
 2021-12-01,Imports,Mexico,Pork,11230.418494334
 2021-12-01,Imports,Chile,Pork,639.168419484
 2021-12-01,Imports,Brazil,Pork,3917.35689600294
@@ -8089,7 +8089,7 @@ month,flow,country,commodity,amount
 2022-02-01,Exports,South Korea,Pork,40504.3486241927
 2022-02-01,Exports,Hong Kong,Pork,2193.50439990108
 2022-02-01,Exports,Taiwan,Pork,341.94747643182
-2022-02-01,Exports,Japan,Pork,99681.614852647
+2022-02-01,Exports,Japan,Pork,99681.6148526469
 2022-02-01,Exports,Australia,Pork,10639.8000669908
 2022-02-01,Exports,New Zealand,Pork,844.2006905682
 2022-02-01,Exports,Cook Islands,Pork,29.24977829256
@@ -8294,7 +8294,7 @@ month,flow,country,commodity,amount
 2022-04-01,Exports,Angola,Pork,55.62001160604
 2022-04-01,Exports,Uganda,Pork,3.057810714
 2022-04-01,Exports,Republic of South Africa,Pork,57.89077226604
-2022-04-01,Exports,World total,Pork,528549.187857325
+2022-04-01,Exports,World total,Pork,528549.187857326
 2022-04-01,Imports,Canada,Pork,71666.1251022966
 2022-04-01,Imports,Mexico,Pork,9683.72048505977
 2022-04-01,Imports,Chile,Pork,677.11657797
@@ -8392,7 +8392,7 @@ month,flow,country,commodity,amount
 2022-05-01,Exports,Gabon,Pork,98.50070316996
 2022-05-01,Exports,Angola,Pork,22.27397949882
 2022-05-01,Exports,World total,Pork,550579.984373926
-2022-05-01,Imports,Canada,Pork,72795.9642060426
+2022-05-01,Imports,Canada,Pork,72795.9642060427
 2022-05-01,Imports,Mexico,Pork,10023.5083607165
 2022-05-01,Imports,Barbados,Pork,38.19507615
 2022-05-01,Imports,Chile,Pork,757.206085986
@@ -8471,7 +8471,7 @@ month,flow,country,commodity,amount
 2022-06-01,Exports,South Korea,Pork,50032.6437560569
 2022-06-01,Exports,Hong Kong,Pork,2229.86741312286
 2022-06-01,Exports,Taiwan,Pork,652.4778327291
-2022-06-01,Exports,Japan,Pork,98618.9819780163
+2022-06-01,Exports,Japan,Pork,98618.9819780164
 2022-06-01,Exports,Australia,Pork,12396.6988552512
 2022-06-01,Exports,New Zealand,Pork,1094.78181903804
 2022-06-01,Exports,Cook Islands,Pork,59.83974629892
@@ -8485,7 +8485,7 @@ month,flow,country,commodity,amount
 2022-06-01,Exports,Angola,Pork,55.62001160604
 2022-06-01,Exports,Djibouti,Pork,1.10949806772
 2022-06-01,Exports,World total,Pork,533351.611435614
-2022-06-01,Imports,Canada,Pork,71124.8746870451
+2022-06-01,Imports,Canada,Pork,71124.874687045
 2022-06-01,Imports,Mexico,Pork,8427.58365273578
 2022-06-01,Imports,Barbados,Pork,64.721088054
 2022-06-01,Imports,Chile,Pork,859.454249724
@@ -8671,7 +8671,7 @@ month,flow,country,commodity,amount
 2022-08-01,Exports,Djibouti,Pork,8.0857818783
 2022-08-01,Exports,World total,Pork,512099.21529991
 2022-08-01,Imports,Canada,Pork,70538.7789645173
-2022-08-01,Imports,Mexico,Pork,9159.72082409215
+2022-08-01,Imports,Mexico,Pork,9159.72082409214
 2022-08-01,Imports,Chile,Pork,1089.354436506
 2022-08-01,Imports,Brazil,Pork,4335.66474075
 2022-08-01,Imports,Denmark,Pork,6735.44791089129
@@ -8790,7 +8790,7 @@ month,flow,country,commodity,amount
 2022-10-01,Exports,Honduras,Pork,9766.3824249516
 2022-10-01,Exports,Nicaragua,Pork,3170.52503408214
 2022-10-01,Exports,Costa Rica,Pork,3247.19486472906
-2022-10-01,Exports,Panama,Pork,2099.5068723552
+2022-10-01,Exports,Panama,Pork,2099.50687235519
 2022-10-01,Exports,Bermuda,Pork,106.823461013443
 2022-10-01,Exports,Bahamas,Pork,1133.90835226001
 2022-10-01,Exports,Cuba,Pork,19.8422593866
@@ -8887,7 +8887,7 @@ month,flow,country,commodity,amount
 2022-11-01,Exports,Honduras,Pork,14531.6077975102
 2022-11-01,Exports,Nicaragua,Pork,4232.59242316974
 2022-11-01,Exports,Costa Rica,Pork,4055.5646496414
-2022-11-01,Exports,Panama,Pork,1173.25412748983
+2022-11-01,Exports,Panama,Pork,1173.25412748984
 2022-11-01,Exports,Bermuda,Pork,258.51845110266
 2022-11-01,Exports,Bahamas,Pork,1489.21734229156
 2022-11-01,Exports,Cuba,Pork,57.34301188392
@@ -8940,7 +8940,7 @@ month,flow,country,commodity,amount
 2022-11-01,Exports,South Korea,Pork,45862.2538828146
 2022-11-01,Exports,Hong Kong,Pork,1918.45755175041
 2022-11-01,Exports,Taiwan,Pork,1532.9324297763
-2022-11-01,Exports,Japan,Pork,83636.4089839307
+2022-11-01,Exports,Japan,Pork,83636.4089839308
 2022-11-01,Exports,Australia,Pork,5730.99694503084
 2022-11-01,Exports,New Zealand,Pork,1041.56111960082
 2022-11-01,Exports,Cook Islands,Pork,15.35636067966
@@ -8958,7 +8958,7 @@ month,flow,country,commodity,amount
 2022-11-01,Exports,French Southern & Antarctic Lands,Pork,6.82259961096
 2022-11-01,Exports,World total,Pork,577463.451693603
 2022-11-01,Imports,Canada,Pork,66114.0584633953
-2022-11-01,Imports,Mexico,Pork,7675.42067196127
+2022-11-01,Imports,Mexico,Pork,7675.42067196128
 2022-11-01,Imports,Chile,Pork,473.180224482
 2022-11-01,Imports,Brazil,Pork,4879.73114643168
 2022-11-01,Imports,Finland,Pork,108.771640236
@@ -8969,7 +8969,7 @@ month,flow,country,commodity,amount
 2022-11-01,Imports,France,Pork,13.0723796310904
 2022-11-01,Imports,"Germany, Fed. Republic",Pork,448.08111007506
 2022-11-01,Imports,Hungary,Pork,847.32766027434
-2022-11-01,Imports,Poland,Pork,4456.04815383865
+2022-11-01,Imports,Poland,Pork,4456.04815383866
 2022-11-01,Imports,Spain,Pork,2132.93847316158
 2022-11-01,Imports,San Marino,Pork,1.2072396011528
 2022-11-01,Imports,Italy,Pork,4705.68543945124
@@ -9070,7 +9070,7 @@ month,flow,country,commodity,amount
 2022-12-01,Imports,Italy,Pork,3392.84859988778
 2022-12-01,Imports,South Korea,Pork,0.0124455391691904
 2022-12-01,Imports,World total,Pork,95901.3003643263
-2023-01-01,Exports,Canada,Pork,46567.9930346562
+2023-01-01,Exports,Canada,Pork,46567.9930346563
 2023-01-01,Exports,Mexico,Pork,228527.007897782
 2023-01-01,Exports,Guatemala,Pork,6048.13837776479
 2023-01-01,Exports,Belize,Pork,542.19402021708
@@ -9147,7 +9147,7 @@ month,flow,country,commodity,amount
 2023-01-01,Exports,Republic of South Africa,Pork,75.51956911842
 2023-01-01,Exports,World total,Pork,552827.893234706
 2023-01-01,Imports,Canada,Pork,67214.1995006426
-2023-01-01,Imports,Mexico,Pork,7447.25430765153
+2023-01-01,Imports,Mexico,Pork,7447.25430765154
 2023-01-01,Imports,Chile,Pork,624.333518046
 2023-01-01,Imports,Brazil,Pork,2935.90532457063
 2023-01-01,Imports,Finland,Pork,55.111140756
@@ -9226,7 +9226,7 @@ month,flow,country,commodity,amount
 2023-02-01,Exports,South Korea,Pork,38659.9257472844
 2023-02-01,Exports,Hong Kong,Pork,2197.5932241396
 2023-02-01,Exports,Taiwan,Pork,1779.66528031404
-2023-02-01,Exports,Japan,Pork,89466.7827709605
+2023-02-01,Exports,Japan,Pork,89466.7827709606
 2023-02-01,Exports,Australia,Pork,9719.83011181644
 2023-02-01,Exports,New Zealand,Pork,778.04441563842
 2023-02-01,Exports,Cook Islands,Pork,5.87963868912
@@ -9353,7 +9353,7 @@ month,flow,country,commodity,amount
 2023-03-01,Imports,South Korea,Pork,0.0124455391691904
 2023-03-01,Imports,Australia,Pork,0.144988536843637
 2023-03-01,Imports,New Zealand,Pork,0.24379096656762
-2023-03-01,Imports,World total,Pork,97798.5544967906
+2023-03-01,Imports,World total,Pork,97798.5544967907
 2023-04-01,Exports,Canada,Pork,38331.7055193041
 2023-04-01,Exports,Mexico,Pork,190578.904462657
 2023-04-01,Exports,Guatemala,Pork,5341.26186166482
@@ -9902,7 +9902,7 @@ month,flow,country,commodity,amount
 2023-09-01,Exports,British Indian Ocean Territory,Pork,1.05253063524
 2023-09-01,Exports,Republic of South Africa,Pork,79.38001656396
 2023-09-01,Exports,World total,Pork,512308.417418019
-2023-09-01,Imports,Canada,Pork,60269.4509451895
+2023-09-01,Imports,Canada,Pork,60269.4509451894
 2023-09-01,Imports,Mexico,Pork,6919.15034447221
 2023-09-01,Imports,Chile,Pork,191.279618586
 2023-09-01,Imports,Brazil,Pork,5165.310296412
@@ -10008,7 +10008,7 @@ month,flow,country,commodity,amount
 2023-10-01,Imports,Mexico,Pork,8924.60426363295
 2023-10-01,Imports,Chile,Pork,420.372913716
 2023-10-01,Imports,Brazil,Pork,6926.34839452551
-2023-10-01,Imports,Denmark,Pork,7991.81834284029
+2023-10-01,Imports,Denmark,Pork,7991.81834284028
 2023-10-01,Imports,United Kingdom,Pork,1618.366713138
 2023-10-01,Imports,Ireland,Pork,836.008094754
 2023-10-01,Imports,Netherlands,Pork,966.589834514682
@@ -10039,7 +10039,7 @@ month,flow,country,commodity,amount
 2023-11-01,Exports,Turks and Caicos Islands,Pork,270.92912814324
 2023-11-01,Exports,Cayman Islands,Pork,280.323651232411
 2023-11-01,Exports,Haiti,Pork,193.46250301308
-2023-11-01,Exports,Dominican Republic,Pork,28735.8618562495
+2023-11-01,Exports,Dominican Republic,Pork,28735.8618562496
 2023-11-01,Exports,Anguilla,Pork,25.59067897428
 2023-11-01,Exports,British Virgin Islands,Pork,106.11445343184
 2023-11-01,Exports,St. Kitts-Nevis,Pork,179.51882001858
@@ -10055,7 +10055,7 @@ month,flow,country,commodity,amount
 2023-11-01,Exports,Curaçao,Pork,313.01077650948
 2023-11-01,Exports,Aruba,Pork,314.96515186626
 2023-11-01,Exports,Guadeloupe,Pork,5.34744293832
-2023-11-01,Exports,Colombia,Pork,33890.9264366476
+2023-11-01,Exports,Colombia,Pork,33890.9264366475
 2023-11-01,Exports,Venezuela,Pork,113.42568546288
 2023-11-01,Exports,Guyana,Pork,211.84810250562
 2023-11-01,Exports,Suriname,Pork,6.63066521964
@@ -10285,7 +10285,7 @@ month,flow,country,commodity,amount
 2024-01-01,Imports,Chile,Pork,674.84581731
 2024-01-01,Imports,Brazil,Pork,7754.056815204
 2024-01-01,Imports,Finland,Pork,39.328251858
-2024-01-01,Imports,Denmark,Pork,7077.62661043578
+2024-01-01,Imports,Denmark,Pork,7077.62661043579
 2024-01-01,Imports,United Kingdom,Pork,650.70520641
 2024-01-01,Imports,Ireland,Pork,1013.504416596
 2024-01-01,Imports,Netherlands,Pork,802.21772108268
@@ -10385,11 +10385,11 @@ month,flow,country,commodity,amount
 2024-02-01,Imports,"Germany, Fed. Republic",Pork,297.8621794071
 2024-02-01,Imports,Hungary,Pork,220.41905554746
 2024-02-01,Imports,Poland,Pork,4132.16519004227
-2024-02-01,Imports,Spain,Pork,2479.735783472
+2024-02-01,Imports,Spain,Pork,2479.73578347199
 2024-02-01,Imports,Italy,Pork,4373.93904552706
 2024-02-01,Imports,Australia,Pork,0.188677564968816
 2024-02-01,Imports,World total,Pork,95694.3851108018
-2024-03-01,Exports,Canada,Pork,50258.1277879222
+2024-03-01,Exports,Canada,Pork,50258.1277879221
 2024-03-01,Exports,Mexico,Pork,196411.448169947
 2024-03-01,Exports,Guatemala,Pork,8753.47389563598
 2024-03-01,Exports,Belize,Pork,287.19198529686
@@ -10535,7 +10535,7 @@ month,flow,country,commodity,amount
 2024-04-01,Exports,Saudi Arabia,Pork,0.1309545468
 2024-04-01,Exports,Qatar,Pork,40.87369188
 2024-04-01,Exports,United Arab Emirates,Pork,5.601944502
-2024-04-01,Exports,Bahrain,Pork,18.5934777652796
+2024-04-01,Exports,Bahrain,Pork,18.5934777652795
 2024-04-01,Exports,India,Pork,1.74107817828
 2024-04-01,Exports,Thailand,Pork,12.96159003216
 2024-04-01,Exports,Vietnam,Pork,1497.20968287576
@@ -10769,7 +10769,7 @@ month,flow,country,commodity,amount
 2024-06-01,Imports,South Korea,Pork,0.0124455391691904
 2024-06-01,Imports,Australia,Pork,0.329118693269864
 2024-06-01,Imports,New Zealand,Pork,0.98858355250356
-2024-06-01,Imports,World total,Pork,96233.2742256646
+2024-06-01,Imports,World total,Pork,96233.2742256647
 2024-07-01,Exports,Canada,Pork,40912.4574701492
 2024-07-01,Exports,Mexico,Pork,235324.929165287
 2024-07-01,Exports,Guatemala,Pork,7179.92379673254
@@ -10846,7 +10846,7 @@ month,flow,country,commodity,amount
 2024-07-01,Exports,Congo (Brazzaville),Pork,121.377668832
 2024-07-01,Exports,Djibouti,Pork,2.58615388332
 2024-07-01,Exports,World total,Pork,567259.432697784
-2024-07-01,Imports,Canada,Pork,56920.2093058959
+2024-07-01,Imports,Canada,Pork,56920.209305896
 2024-07-01,Imports,Mexico,Pork,6852.32880693497
 2024-07-01,Imports,Chile,Pork,318.596539086
 2024-07-01,Imports,Brazil,Pork,6367.35116453184
@@ -10937,9 +10937,9 @@ month,flow,country,commodity,amount
 2024-08-01,Exports,Egypt,Pork,24.70226040072
 2024-08-01,Exports,Angola,Pork,89.09591799528
 2024-08-01,Exports,Republic of South Africa,Pork,79.29251511678
-2024-08-01,Exports,World total,Pork,560097.224716248
+2024-08-01,Exports,World total,Pork,560097.224716247
 2024-08-01,Imports,Canada,Pork,55265.3771686259
-2024-08-01,Imports,Mexico,Pork,6612.8951663484
+2024-08-01,Imports,Mexico,Pork,6612.89516634841
 2024-08-01,Imports,Chile,Pork,312.917432814
 2024-08-01,Imports,Brazil,Pork,6246.95461839927
 2024-08-01,Imports,Denmark,Pork,7299.76529150605
@@ -11033,7 +11033,7 @@ month,flow,country,commodity,amount
 2024-09-01,Exports,Namibia,Pork,7.53636802968
 2024-09-01,Exports,World total,Pork,549872.950004193
 2024-09-01,Imports,Canada,Pork,55897.57687596
-2024-09-01,Imports,Mexico,Pork,6941.41687642263
+2024-09-01,Imports,Mexico,Pork,6941.41687642262
 2024-09-01,Imports,Chile,Pork,372.991177692
 2024-09-01,Imports,Brazil,Pork,3643.53430880651
 2024-09-01,Imports,Finland,Pork,54.967840326
@@ -11053,7 +11053,7 @@ month,flow,country,commodity,amount
 2024-09-01,Imports,New Zealand,Pork,1.6923715416162
 2024-09-01,Imports,World total,Pork,87081.484938
 2024-10-01,Exports,Canada,Pork,44224.2549580541
-2024-10-01,Exports,Mexico,Pork,224963.254932035
+2024-10-01,Exports,Mexico,Pork,224963.254932034
 2024-10-01,Exports,Guatemala,Pork,7683.85896009749
 2024-10-01,Exports,Belize,Pork,317.71819563498
 2024-10-01,Exports,El Salvador,Pork,5288.26142601162
@@ -11142,7 +11142,7 @@ month,flow,country,commodity,amount
 2024-10-01,Imports,Italy,Pork,5966.50249348535
 2024-10-01,Imports,Australia,Pork,0.0042083473793256
 2024-10-01,Imports,New Zealand,Pork,0.1354394258709
-2024-10-01,Imports,World total,Pork,94657.1764361394
+2024-10-01,Imports,World total,Pork,94657.1764361395
 2024-11-01,Exports,Canada,Pork,56145.3347759461
 2024-11-01,Exports,Mexico,Pork,229639.904239746
 2024-11-01,Exports,Guatemala,Pork,10819.125814537
@@ -11196,7 +11196,7 @@ month,flow,country,commodity,amount
 2024-11-01,Exports,Vietnam,Pork,903.905227818738
 2024-11-01,Exports,Cambodia,Pork,1.0767373848
 2024-11-01,Exports,Malaysia,Pork,1912.77607970736
-2024-11-01,Exports,Singapore,Pork,648.346678083691
+2024-11-01,Exports,Singapore,Pork,648.34667808369
 2024-11-01,Exports,Indonesia,Pork,293.47337225304
 2024-11-01,Exports,Philippines,Pork,3785.73273289883
 2024-11-01,Exports,China,Pork,48769.8734664301
@@ -11228,7 +11228,7 @@ month,flow,country,commodity,amount
 2024-11-01,Imports,Mexico,Pork,7817.32150636318
 2024-11-01,Imports,Chile,Pork,328.471041024
 2024-11-01,Imports,Brazil,Pork,6383.89976251365
-2024-11-01,Imports,Denmark,Pork,5193.29209500398
+2024-11-01,Imports,Denmark,Pork,5193.29209500399
 2024-11-01,Imports,United Kingdom,Pork,861.160627152
 2024-11-01,Imports,Ireland,Pork,571.90099302
 2024-11-01,Imports,Netherlands,Pork,1092.83959465498
@@ -11242,7 +11242,7 @@ month,flow,country,commodity,amount
 2024-11-01,Imports,Australia,Pork,0.148239535056102
 2024-11-01,Imports,World total,Pork,95117.1912789482
 2024-12-01,Exports,Canada,Pork,45503.7516711765
-2024-12-01,Exports,Mexico,Pork,248664.95870341
+2024-12-01,Exports,Mexico,Pork,248664.958703409
 2024-12-01,Exports,Guatemala,Pork,9160.38269778114
 2024-12-01,Exports,Belize,Pork,519.5475036927
 2024-12-01,Exports,El Salvador,Pork,4842.27726419808
@@ -11321,7 +11321,7 @@ month,flow,country,commodity,amount
 2024-12-01,Exports,Mauritius,Pork,2.3819838399
 2024-12-01,Exports,Republic of South Africa,Pork,79.38001656396
 2024-12-01,Exports,World total,Pork,646982.731449624
-2024-12-01,Imports,Canada,Pork,58529.5799286339
+2024-12-01,Imports,Canada,Pork,58529.5799286338
 2024-12-01,Imports,Mexico,Pork,8728.85474704082
 2024-12-01,Imports,Chile,Pork,473.07881187
 2024-12-01,Imports,Brazil,Pork,5993.08018667094
@@ -11335,12 +11335,12 @@ month,flow,country,commodity,amount
 2024-12-01,Imports,"Germany, Fed. Republic",Pork,326.79114110622
 2024-12-01,Imports,Hungary,Pork,185.56682568984
 2024-12-01,Imports,Lithuania,Pork,35.27855965998
-2024-12-01,Imports,Poland,Pork,5784.78372151143
+2024-12-01,Imports,Poland,Pork,5784.78372151142
 2024-12-01,Imports,Spain,Pork,4055.90850453474
 2024-12-01,Imports,Italy,Pork,5075.6932976627
 2024-12-01,Imports,South Korea,Pork,0.0124455391691904
 2024-12-01,Imports,New Zealand,Pork,1.13946103066094
-2024-12-01,Imports,World total,Pork,95513.0761723453
+2024-12-01,Imports,World total,Pork,95513.0761723454
 2025-01-01,Exports,Canada,Pork,37963.1256521145
 2025-01-01,Exports,Mexico,Pork,240075.835411401
 2025-01-01,Exports,Guatemala,Pork,9521.20092282282
@@ -11422,7 +11422,7 @@ month,flow,country,commodity,amount
 2025-01-01,Exports,Namibia,Pork,6.38112405546
 2025-01-01,Exports,World total,Pork,576618.32109124
 2025-01-01,Imports,Canada,Pork,58781.7078264244
-2025-01-01,Imports,Mexico,Pork,7706.43526201833
+2025-01-01,Imports,Mexico,Pork,7706.43526201834
 2025-01-01,Imports,Chile,Pork,652.20434937
 2025-01-01,Imports,Brazil,Pork,7941.39467980404
 2025-01-01,Imports,Finland,Pork,54.945794106
@@ -11440,7 +11440,7 @@ month,flow,country,commodity,amount
 2025-01-01,Imports,Croatia,Pork,1.95902111970598
 2025-01-01,Imports,Australia,Pork,0.0037695623445144
 2025-01-01,Imports,New Zealand,Pork,0.60910464735702
-2025-01-01,Imports,World total,Pork,94415.6037783309
+2025-01-01,Imports,World total,Pork,94415.603778331
 2025-02-01,Exports,Canada,Pork,40524.6272037255
 2025-02-01,Exports,Mexico,Pork,214561.736569742
 2025-02-01,Exports,Guatemala,Pork,10729.0773371918
@@ -11611,7 +11611,7 @@ month,flow,country,commodity,amount
 2025-03-01,Exports,Republic of South Africa,Pork,1.04932582033104
 2025-03-01,Exports,Namibia,Pork,5.86259696106
 2025-03-01,Exports,World total,Pork,641064.019459955
-2025-03-01,Imports,Canada,Pork,58235.3404323656
+2025-03-01,Imports,Canada,Pork,58235.3404323657
 2025-03-01,Imports,Mexico,Pork,7744.10300635784
 2025-03-01,Imports,Chile,Pork,464.81147937
 2025-03-01,Imports,Brazil,Pork,6001.89862171847
@@ -11656,7 +11656,7 @@ month,flow,country,commodity,amount
 2025-04-01,Exports,St. Vincent and The Grenadines,Pork,103.68621662238
 2025-04-01,Exports,Grenada,Pork,44.6972502343935
 2025-04-01,Exports,Barbados,Pork,148.107672039691
-2025-04-01,Exports,Trinidad and Tobago,Pork,1234.69081707659
+2025-04-01,Exports,Trinidad and Tobago,Pork,1234.69081707658
 2025-04-01,Exports,Sint Maarten,Pork,118.124128487544
 2025-04-01,Exports,Curaçao,Pork,240.54269083992
 2025-04-01,Exports,Aruba,Pork,267.5920579605
@@ -11708,7 +11708,7 @@ month,flow,country,commodity,amount
 2025-04-01,Exports,Sierra Leone,Pork,24.34484708208
 2025-04-01,Exports,Djibouti,Pork,2.64772897578
 2025-04-01,Exports,World total,Pork,575569.706074062
-2025-04-01,Imports,Canada,Pork,50180.1861200571
+2025-04-01,Imports,Canada,Pork,50180.1861200572
 2025-04-01,Imports,Mexico,Pork,7157.33293870257
 2025-04-01,Imports,Chile,Pork,585.033926274
 2025-04-01,Imports,Brazil,Pork,5175.66529155418
@@ -11725,7 +11725,7 @@ month,flow,country,commodity,amount
 2025-04-01,Imports,Spain,Pork,4110.65184820248
 2025-04-01,Imports,Italy,Pork,6533.83407610125
 2025-04-01,Imports,Australia,Pork,0.34980142422892
-2025-04-01,Imports,World total,Pork,94623.7593415249
+2025-04-01,Imports,World total,Pork,94623.759341525
 2025-05-01,Exports,Canada,Pork,34734.9262328769
 2025-05-01,Exports,Mexico,Pork,218382.145194449
 2025-05-01,Exports,Guatemala,Pork,9686.89078837578
@@ -11788,7 +11788,7 @@ month,flow,country,commodity,amount
 2025-05-01,Exports,South Korea,Pork,65362.0727072263
 2025-05-01,Exports,Hong Kong,Pork,2136.26952472626
 2025-05-01,Exports,Taiwan,Pork,1539.50345997084
-2025-05-01,Exports,Japan,Pork,93770.3392866714
+2025-05-01,Exports,Japan,Pork,93770.3392866715
 2025-05-01,Exports,Australia,Pork,20321.5115148557
 2025-05-01,Exports,New Zealand,Pork,2261.91291666606
 2025-05-01,Exports,Cook Islands,Pork,8.337880404
@@ -11837,7 +11837,7 @@ month,flow,country,commodity,amount
 2025-06-01,Exports,Cuba,Pork,5019.78092743134
 2025-06-01,Exports,Jamaica,Pork,54.1814516586
 2025-06-01,Exports,Turks and Caicos Islands,Pork,184.81471889454
-2025-06-01,Exports,Cayman Islands,Pork,151.339424541437
+2025-06-01,Exports,Cayman Islands,Pork,151.339424541436
 2025-06-01,Exports,Haiti,Pork,184.93976505438
 2025-06-01,Exports,Dominican Republic,Pork,20189.8432185417
 2025-06-01,Exports,Anguilla,Pork,3.4475878836
@@ -11939,7 +11939,7 @@ month,flow,country,commodity,amount
 2025-07-01,Exports,Dominican Republic,Pork,21258.9790702792
 2025-07-01,Exports,Anguilla,Pork,7.39630839402
 2025-07-01,Exports,British Virgin Islands,Pork,77.73565515282
-2025-07-01,Exports,St. Kitts-Nevis,Pork,85.9238935757294
+2025-07-01,Exports,St. Kitts-Nevis,Pork,85.9238935757295
 2025-07-01,Exports,Antigua & Barbuda,Pork,186.954652364344
 2025-07-01,Exports,Montserrat,Pork,3.0723612192
 2025-07-01,Exports,Dominica,Pork,4.77305072244
@@ -12018,7 +12018,7 @@ month,flow,country,commodity,amount
 2025-07-01,Imports,New Zealand,Pork,0.2708788517418
 2025-07-01,Imports,World total,Pork,96478.8219993935
 2025-08-01,Exports,Canada,Pork,39003.2772620389
-2025-08-01,Exports,Mexico,Pork,224896.125653257
+2025-08-01,Exports,Mexico,Pork,224896.125653256
 2025-08-01,Exports,Guatemala,Pork,7862.11686959706
 2025-08-01,Exports,Belize,Pork,270.12157510464
 2025-08-01,Exports,El Salvador,Pork,5155.49351147796
@@ -12277,7 +12277,7 @@ month,flow,country,commodity,amount
 2025-10-01,Exports,Congo (Brazzaville),Pork,79.38001656396
 2025-10-01,Exports,Djibouti,Pork,3.23431275132
 2025-10-01,Exports,Republic of South Africa,Pork,77.77906416
-2025-10-01,Exports,World total,Pork,632582.299493678
+2025-10-01,Exports,World total,Pork,632582.299493679
 2025-10-01,Imports,Canada,Pork,67454.2251867736
 2025-10-01,Imports,Mexico,Pork,9829.96188461835
 2025-10-01,Imports,Chile,Pork,284.014838394
@@ -12372,7 +12372,7 @@ month,flow,country,commodity,amount
 2025-11-01,Exports,Djibouti,Pork,1.17640834542
 2025-11-01,Exports,Mauritius,Pork,1.9415003643
 2025-11-01,Exports,French Southern & Antarctic Lands,Pork,1.53289572282
-2025-11-01,Exports,World total,Pork,612187.471276409
+2025-11-01,Exports,World total,Pork,612187.471276408
 2025-11-01,Imports,Canada,Pork,63786.7734689183
 2025-11-01,Imports,Mexico,Pork,8585.63070996891
 2025-11-01,Imports,Chile,Pork,470.23484949
@@ -12392,7 +12392,7 @@ month,flow,country,commodity,amount
 2025-11-01,Imports,World total,Pork,96944.2618190265
 2025-12-01,Exports,Canada,Pork,40860.1857067216
 2025-12-01,Exports,Mexico,Pork,267198.093426875
-2025-12-01,Exports,Guatemala,Pork,8372.5524830827
+2025-12-01,Exports,Guatemala,Pork,8372.55248308271
 2025-12-01,Exports,Belize,Pork,803.44679784768
 2025-12-01,Exports,El Salvador,Pork,4452.4564651287
 2025-12-01,Exports,Honduras,Pork,14530.65899434
@@ -12447,7 +12447,7 @@ month,flow,country,commodity,amount
 2025-12-01,Exports,Philippines,Pork,3721.01551106838
 2025-12-01,Exports,Macao (Macau),Pork,43.48279587834
 2025-12-01,Exports,China,Pork,22619.39325833
-2025-12-01,Exports,South Korea,Pork,59145.4425539766
+2025-12-01,Exports,South Korea,Pork,59145.4425539767
 2025-12-01,Exports,Hong Kong,Pork,1835.73796877636
 2025-12-01,Exports,Taiwan,Pork,3161.10984309162
 2025-12-01,Exports,Japan,Pork,74053.0030199576
@@ -12560,8 +12560,8 @@ month,flow,country,commodity,amount
 2026-01-01,Exports,Congo (Brazzaville),Pork,159.77440175634
 2026-01-01,Exports,Mauritius,Pork,7.1945634348
 2026-01-01,Exports,World total,Pork,589971.967719936
-2026-01-01,Imports,Canada,Pork,57961.1093964951
-2026-01-01,Imports,Mexico,Pork,7581.54346988986
+2026-01-01,Imports,Canada,Pork,57961.1093964952
+2026-01-01,Imports,Mexico,Pork,7581.54346988985
 2026-01-01,Imports,Chile,Pork,420.214180932
 2026-01-01,Imports,Brazil,Pork,2298.14841455136
 2026-01-01,Imports,Finland,Pork,55.069252938
@@ -12654,7 +12654,7 @@ month,flow,country,commodity,amount
 2026-02-01,Exports,Gabon,Pork,100.37388229848
 2026-02-01,Exports,Namibia,Pork,6.08945256486
 2026-02-01,Exports,World total,Pork,574236.628069904
-2026-02-01,Imports,Canada,Pork,59503.4212809875
+2026-02-01,Imports,Canada,Pork,59503.4212809876
 2026-02-01,Imports,Mexico,Pork,7722.48855840313
 2026-02-01,Imports,Chile,Pork,361.906338276
 2026-02-01,Imports,Brazil,Pork,1689.330317933
@@ -12671,7 +12671,7 @@ month,flow,country,commodity,amount
 2026-02-01,Imports,Australia,Pork,0.766617290138095
 2026-02-01,Imports,New Zealand,Pork,0.024851270802
 2026-02-01,Imports,World total,Pork,84058.1558932795
-2026-03-01,Exports,Canada,Pork,47346.0935197516
+2026-03-01,Exports,Canada,Pork,47346.0935197515
 2026-03-01,Exports,Mexico,Pork,237627.972352979
 2026-03-01,Exports,Guatemala,Pork,10447.6087931153
 2026-03-01,Exports,Belize,Pork,234.64400421672
@@ -12729,7 +12729,7 @@ month,flow,country,commodity,amount
 2026-03-01,Exports,Indonesia,Pork,1267.0812515781
 2026-03-01,Exports,Philippines,Pork,8805.33286620246
 2026-03-01,Exports,China,Pork,35791.9228021307
-2026-03-01,Exports,South Korea,Pork,73887.1115196765
+2026-03-01,Exports,South Korea,Pork,73887.1115196766
 2026-03-01,Exports,Hong Kong,Pork,2037.92698113858
 2026-03-01,Exports,Taiwan,Pork,826.68818752632
 2026-03-01,Exports,Japan,Pork,110569.943589118
@@ -13020,7 +13020,7 @@ month,flow,country,commodity,amount
 2026-06-01,Exports,South Korea,Pork,38422.6357557433
 2026-06-01,Exports,Hong Kong,Pork,1279.38784841406
 2026-06-01,Exports,Taiwan,Pork,283.6118334924
-2026-06-01,Exports,Japan,Pork,87443.6730322377
+2026-06-01,Exports,Japan,Pork,87443.6730322378
 2026-06-01,Exports,Australia,Pork,8976.47074954938
 2026-06-01,Exports,New Zealand,Pork,1691.51527743408
 2026-06-01,Exports,Cook Islands,Pork,3.66370697826
@@ -13116,7 +13116,7 @@ month,flow,country,commodity,amount
 2026-07-01,Exports,South Korea,Pork,36416.2667259926
 2026-07-01,Exports,Hong Kong,Pork,894.0534771609
 2026-07-01,Exports,Taiwan,Pork,550.27235047302
-2026-07-01,Exports,Japan,Pork,90948.3780201053
+2026-07-01,Exports,Japan,Pork,90948.3780201054
 2026-07-01,Exports,Australia,Pork,11655.9035345088
 2026-07-01,Exports,New Zealand,Pork,2604.2697032184
 2026-07-01,Exports,Cook Islands,Pork,87.83959210236
@@ -13181,7 +13181,7 @@ month,flow,country,commodity,amount
 2026-08-01,Exports,Curaçao,Pork,349.73706734442
 2026-08-01,Exports,Aruba,Pork,363.13911880596
 2026-08-01,Exports,Guadeloupe,Pork,0.53589951576
-2026-08-01,Exports,Colombia,Pork,36876.018245133
+2026-08-01,Exports,Colombia,Pork,36876.0182451331
 2026-08-01,Exports,Guyana,Pork,81.04699739682
 2026-08-01,Exports,Suriname,Pork,13.297924563026
 2026-08-01,Exports,Ecuador,Pork,3.89018779632
@@ -13237,7 +13237,7 @@ month,flow,country,commodity,amount
 2026-08-01,Imports,France,Pork,15.9946100557886
 2026-08-01,Imports,"Germany, Fed. Republic",Pork,86.8199985198
 2026-08-01,Imports,Poland,Pork,6880.47739160515
-2026-08-01,Imports,Spain,Pork,9371.62293808081
+2026-08-01,Imports,Spain,Pork,9371.62293808082
 2026-08-01,Imports,Italy,Pork,4028.98838585739
 2026-08-01,Imports,Australia,Pork,0.346879514792563
 2026-08-01,Imports,World total,Pork,99550.7671611199
@@ -13333,3 +13333,98 @@ month,flow,country,commodity,amount
 2026-09-01,Imports,Australia,Pork,0.0161153776421568
 2026-09-01,Imports,New Zealand,Pork,0.534475776169703
 2026-09-01,Imports,World total,Pork,86451.7933592429
+2026-10-01,Exports,Canada,Pork,34672.9777307248
+2026-10-01,Exports,Mexico,Pork,227024.247440759
+2026-10-01,Exports,Guatemala,Pork,13041.122476289
+2026-10-01,Exports,Belize,Pork,1087.17552039852
+2026-10-01,Exports,El Salvador,Pork,4903.48202425452
+2026-10-01,Exports,Honduras,Pork,20166.1244431567
+2026-10-01,Exports,Nicaragua,Pork,5475.9806682525
+2026-10-01,Exports,Costa Rica,Pork,7520.56622512524
+2026-10-01,Exports,Panama,Pork,6030.04150782707
+2026-10-01,Exports,Bermuda,Pork,169.16620170744
+2026-10-01,Exports,Bahamas,Pork,1577.28290729793
+2026-10-01,Exports,Cuba,Pork,9138.45759767234
+2026-10-01,Exports,Jamaica,Pork,262.510019327908
+2026-10-01,Exports,Turks and Caicos Islands,Pork,175.01929674768
+2026-10-01,Exports,Cayman Islands,Pork,174.37250474532
+2026-10-01,Exports,Haiti,Pork,219.45605461164
+2026-10-01,Exports,Dominican Republic,Pork,30168.548193665
+2026-10-01,Exports,Anguilla,Pork,11.7132669171
+2026-10-01,Exports,British Virgin Islands,Pork,119.5745084982
+2026-10-01,Exports,St. Kitts-Nevis,Pork,165.75091153614
+2026-10-01,Exports,Antigua & Barbuda,Pork,257.53741635888
+2026-10-01,Exports,Montserrat,Pork,6.5876309982
+2026-10-01,Exports,Dominica,Pork,19.33102959102
+2026-10-01,Exports,St. Lucia,Pork,262.58813922222
+2026-10-01,Exports,St. Vincent and The Grenadines,Pork,339.87945281094
+2026-10-01,Exports,Grenada,Pork,551.409869595007
+2026-10-01,Exports,Barbados,Pork,157.72994554464
+2026-10-01,Exports,Trinidad and Tobago,Pork,1143.89618953806
+2026-10-01,Exports,Sint Maarten,Pork,189.755169133825
+2026-10-01,Exports,Curaçao,Pork,304.80404906826
+2026-10-01,Exports,Aruba,Pork,766.564231632699
+2026-10-01,Exports,Guadeloupe,Pork,1.24664760234
+2026-10-01,Exports,Colombia,Pork,39166.9025404255
+2026-10-01,Exports,Venezuela,Pork,178.39137632778
+2026-10-01,Exports,Guyana,Pork,211.58401083624
+2026-10-01,Exports,Suriname,Pork,32.4338498469833
+2026-10-01,Exports,Ecuador,Pork,88.8824224008
+2026-10-01,Exports,Peru,Pork,1093.62750100506
+2026-10-01,Exports,Chile,Pork,960.98893164414
+2026-10-01,Exports,Paraguay,Pork,41.0122523727
+2026-10-01,Exports,Uruguay,Pork,11.67245936388
+2026-10-01,Exports,Argentina,Pork,85.0967557335
+2026-10-01,Exports,United Kingdom,Pork,424.51489139094
+2026-10-01,Exports,Netherlands,Pork,84.24427249854
+2026-10-01,Exports,Belgium,Pork,64.20337666974
+2026-10-01,Exports,Italy,Pork,0.05887203849513
+2026-10-01,Exports,Macedonia (Skopje),Pork,80.36197724898
+2026-10-01,Exports,Lebanon,Pork,1.0672575102
+2026-10-01,Exports,Jordan,Pork,15.032215107
+2026-10-01,Exports,Saudi Arabia,Pork,47.84788129968
+2026-10-01,Exports,United Arab Emirates,Pork,197.55646402086
+2026-10-01,Exports,Bahrain,Pork,1.14664594842
+2026-10-01,Exports,Thailand,Pork,42.95256224112
+2026-10-01,Exports,Vietnam,Pork,543.20944706406
+2026-10-01,Exports,Malaysia,Pork,142.42642965432
+2026-10-01,Exports,Singapore,Pork,649.4242107969
+2026-10-01,Exports,Philippines,Pork,1823.61263965177
+2026-10-01,Exports,China,Pork,23099.1893329718
+2026-10-01,Exports,South Korea,Pork,43691.6227007182
+2026-10-01,Exports,Hong Kong,Pork,2916.39979937754
+2026-10-01,Exports,Taiwan,Pork,1583.35350178194
+2026-10-01,Exports,Japan,Pork,79060.5570035459
+2026-10-01,Exports,Australia,Pork,7800.87723242058
+2026-10-01,Exports,New Zealand,Pork,1237.21078400766
+2026-10-01,Exports,Cook Islands,Pork,55.38967269948
+2026-10-01,Exports,Western Samoa,Pork,248.62538624742
+2026-10-01,Exports,Kiribati,Pork,21.05713838592
+2026-10-01,Exports,French Polynesia,Pork,712.38393815022
+2026-10-01,Exports,Marshall Islands,Pork,163.09912605588
+2026-10-01,Exports,"Micronesia, Federated States",Pork,302.04331116876
+2026-10-01,Exports,Palau,Pork,62.21132432298
+2026-10-01,Exports,Tonga,Pork,1.10874849624
+2026-10-01,Exports,Gabon,Pork,348.0775160877
+2026-10-01,Exports,Kenya,Pork,3.73313052504
+2026-10-01,Exports,Seychelles,Pork,2.84865822486
+2026-10-01,Exports,Republic of South Africa,Pork,57.65915467872
+2026-10-01,Exports,World total,Pork,573460.597973574
+2026-10-01,Imports,Canada,Pork,61736.3929939049
+2026-10-01,Imports,Mexico,Pork,9611.63541301273
+2026-10-01,Imports,Chile,Pork,425.026870758
+2026-10-01,Imports,Brazil,Pork,1929.79584973224
+2026-10-01,Imports,Finland,Pork,83.636744814
+2026-10-01,Imports,Denmark,Pork,7872.82081327652
+2026-10-01,Imports,United Kingdom,Pork,1055.460577878
+2026-10-01,Imports,Ireland,Pork,262.41615666
+2026-10-01,Imports,Netherlands,Pork,766.297947114
+2026-10-01,Imports,France,Pork,11.41475685994
+2026-10-01,Imports,"Germany, Fed. Republic",Pork,82.68123959298
+2026-10-01,Imports,Lithuania,Pork,69.2319651282
+2026-10-01,Imports,Poland,Pork,4795.3558285412
+2026-10-01,Imports,Spain,Pork,5087.45470982238
+2026-10-01,Imports,Italy,Pork,4570.54855279911
+2026-10-01,Imports,Croatia,Pork,5.67981974106348
+2026-10-01,Imports,New Zealand,Pork,0.98063114584692
+2026-10-01,Imports,World total,Pork,98366.8308707812
