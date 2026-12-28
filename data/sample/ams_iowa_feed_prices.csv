@@ -3077,6 +3077,7 @@ date,item,value,unit,report
 2026-12-04,corn_cash_iowa,4.19,$/bu,AMS_2850
 2026-12-11,corn_cash_iowa,4.09,$/bu,AMS_2850
 2026-12-18,corn_cash_iowa,4.1,$/bu,AMS_2850
+2026-12-23,corn_cash_iowa,4.16,$/bu,AMS_2850
 2026-10-19,corn_futures_2026_12,4.67,$/bu,AMS_2850
 2026-10-20,corn_futures_2026_12,4.62,$/bu,AMS_2850
 2026-10-23,corn_futures_2026_12,4.56,$/bu,AMS_2850
@@ -3098,6 +3099,7 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2027_03,4.6025,$/bu,AMS_2850
 2026-12-11,corn_futures_2027_03,4.44,$/bu,AMS_2850
 2026-12-18,corn_futures_2027_03,4.4125,$/bu,AMS_2850
+2026-12-23,corn_futures_2027_03,4.47,$/bu,AMS_2850
 2026-10-19,corn_futures_2027_05,4.885,$/bu,AMS_2850
 2026-10-20,corn_futures_2027_05,4.84,$/bu,AMS_2850
 2026-10-23,corn_futures_2027_05,4.79,$/bu,AMS_2850
@@ -3109,6 +3111,7 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2027_05,4.6975,$/bu,AMS_2850
 2026-12-11,corn_futures_2027_05,4.5325,$/bu,AMS_2850
 2026-12-18,corn_futures_2027_05,4.5125,$/bu,AMS_2850
+2026-12-23,corn_futures_2027_05,4.5825,$/bu,AMS_2850
 2026-10-19,corn_futures_2027_07,4.95,$/bu,AMS_2850
 2026-10-20,corn_futures_2027_07,4.9075,$/bu,AMS_2850
 2026-10-23,corn_futures_2027_07,4.855,$/bu,AMS_2850
@@ -3120,6 +3123,7 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2027_07,4.775,$/bu,AMS_2850
 2026-12-11,corn_futures_2027_07,4.61,$/bu,AMS_2850
 2026-12-18,corn_futures_2027_07,4.5975,$/bu,AMS_2850
+2026-12-23,corn_futures_2027_07,4.6775,$/bu,AMS_2850
 2026-10-19,corn_futures_2027_09,4.91,$/bu,AMS_2850
 2026-10-20,corn_futures_2027_09,4.89,$/bu,AMS_2850
 2026-10-23,corn_futures_2027_09,4.82,$/bu,AMS_2850
@@ -3131,6 +3135,7 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2027_09,4.74,$/bu,AMS_2850
 2026-12-11,corn_futures_2027_09,4.6125,$/bu,AMS_2850
 2026-12-18,corn_futures_2027_09,4.615,$/bu,AMS_2850
+2026-12-23,corn_futures_2027_09,4.695,$/bu,AMS_2850
 2026-10-19,corn_futures_2027_12,5.0425,$/bu,AMS_2850
 2026-10-20,corn_futures_2027_12,5.03,$/bu,AMS_2850
 2026-10-23,corn_futures_2027_12,4.95,$/bu,AMS_2850
@@ -3142,6 +3147,7 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2027_12,4.8875,$/bu,AMS_2850
 2026-12-11,corn_futures_2027_12,4.7675,$/bu,AMS_2850
 2026-12-18,corn_futures_2027_12,4.7625,$/bu,AMS_2850
+2026-12-23,corn_futures_2027_12,4.8525,$/bu,AMS_2850
 2026-10-19,corn_futures_2028_03,5.18,$/bu,AMS_2850
 2026-10-20,corn_futures_2028_03,5.17,$/bu,AMS_2850
 2026-10-23,corn_futures_2028_03,5.0875,$/bu,AMS_2850
@@ -3153,7 +3159,9 @@ date,item,value,unit,report
 2026-12-04,corn_futures_2028_03,5.0225,$/bu,AMS_2850
 2026-12-11,corn_futures_2028_03,4.9,$/bu,AMS_2850
 2026-12-18,corn_futures_2028_03,4.895,$/bu,AMS_2850
+2026-12-23,corn_futures_2028_03,4.985,$/bu,AMS_2850
 2026-12-18,corn_futures_2028_05,4.9725,$/bu,AMS_2850
+2026-12-23,corn_futures_2028_05,5.06,$/bu,AMS_2850
 2022-02-11,ddgs_iowa,228.17,$/ton,AMS_3511
 2022-02-18,ddgs_iowa,236.67,$/ton,AMS_3511
 2022-02-25,ddgs_iowa,251.87,$/ton,AMS_3511
